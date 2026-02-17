@@ -1,5 +1,5 @@
-# FullStackWebApp
- FYP Recommendation Web App for VGR.
+# VGR
+ Final Year Project Recommendation Web App - VGR.
  VGR is a video games recommendation app.
 
 Supporting Documents Source Code Files </br>
